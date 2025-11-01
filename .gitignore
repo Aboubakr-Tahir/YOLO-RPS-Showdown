@@ -66,6 +66,3 @@ venv.bak/
 *.swp
 *.swo
 
-# Trained models (large files)
-*.pt
-*.weights
